@@ -44,7 +44,7 @@ Because the myVAILLANT API isn't documented, you can help the development of thi
     With docker, the results will be put into `test_data/`.
 
 You can then either create a PR with the created folder, or zip it
-and [attach it to an issue](https://github.com/signalkraft/myVaillant/issues/new/choose).
+and [attach it to an issue](https://github.com/rmalbrecht/myVaillant/issues/new/choose).
 
 ## Contributing to the HA Component
 
@@ -93,7 +93,8 @@ password `test`.
 
 The integration should be configured and show entities on the default dashboard.
 
-![default-dashboard](https://github.com/user-attachments/assets/fc3bb5b5-1a8e-44dd-95d3-24f70e33ea82)
+![default-dashboard](https://github.com/user-attachments/assets/45111119-800b-464f-b1b4-086d8be48b06)
+
 
 ## Contributing to the underlying myVaillant library
 
