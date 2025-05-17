@@ -1,10 +1,8 @@
-# Entities
-
 You can expect these entities, although names will vary based on your home name (here "Home"),
 installed devices (in this example "aroTHERM plus" and "Hydraulic Station"),
 or the naming of your heating zones (in this case "Zone 1"):
 
-## Sample Entities
+# Sample Entities
 
 | Entity                                                                        | Unit   | Class        | Sample                    |
 |-------------------------------------------------------------------------------|--------|--------------|---------------------------|
@@ -71,7 +69,7 @@ or the naming of your heating zones (in this case "Zone 1"):
 | Home Zone 1 (Circuit 0) Ventilation Boost                                     |        |              | off                       |
 | Home Domestic Hot Water 0                                                     |        |              | Time Controlled           |
 
-## Climate Entities
+# Climate Entities
 
 Home Assistant's built-in climate modes differ from Vaillant's.
 The following table shows the mapping for zones:
@@ -88,7 +86,7 @@ The following table shows the mapping for zones:
     | :material-thermostat-auto: Auto<br/>:material-sun-snowflake-variant: Heat / Cool | :material-rocket-launch: Boost Preset      | Quick Veto Mode      |
     | :material-thermostat-auto: Auto<br/>:material-sun-snowflake-variant: Heat / Cool | :material-bed: Sleep Preset                | Off                  |
 
-=== "VRC700 Controller"
+== "VRC700 Controller"
         
     | Home Assistant Mode             | Home Assistant Preset             | Vaillant Mode |
     |---------------------------------|-----------------------------------|---------------|
@@ -97,7 +95,7 @@ The following table shows the mapping for zones:
     | :material-thermostat-auto: Auto | :material-home: Home Preset       | Day Mode      |
     | :material-thermostat-auto: Auto | :material-leaf: Eco Preset        | Night Mode    |
 
-### Ambisense Room Thermostats
+## Ambisense Room Thermostats
 
 There are separate climate entities for Ambisense room thermostats (only supported on VRC700 controllers):
 
@@ -108,14 +106,12 @@ There are separate climate entities for Ambisense room thermostats (only support
 | :material-sun-snowflake-variant: Heat / Cool                                      | :material-circle-small: No Preset     | Manual Mode     |
 | :material-thermostat-auto: Auto<br />:material-sun-snowflake-variant: Heat / Cool | :material-rocket-launch: Boost Preset | Quick Veto Mode |
 
-## Calendar Entities
-
-<video style="float: right; width: 40%; margin: 0 0 15px 15px; min-width: 200px;" autoplay muted loop playsinline style="max-width: 600px; width: 100%; margin: 0 auto;">
-    <source src="/VaillantCloud/assets/calendar.mp4" type="video/mp4">
-</video>
+# Calendar Entities
 
 Each zone and water heater has a calendar for changing the heating schedule. Water heaters also have a calendar for 
 the circulation pump.
+
+https://github.com/user-attachments/assets/b211a4fe-8de4-430a-af26-b828677bcaf8
 
 In each calendar, you can:
 
@@ -129,12 +125,12 @@ In each calendar, you can:
 
     Individual events can't be edited, only the whole weekly schedule.
 
-## Extra State Attributes
+# Extra State Attributes
 
 Some entities come with extra state attributes for debugging and advanced usage. Your attributes may be different,
 depending on your devices.
 
-### Home Sensor
+## Home Sensor
 
 ```yaml
 migration_finished_at: redacted
@@ -191,7 +187,7 @@ eebus:
   pine_capable: true
 ```
 
-### Control Error Binary Sensor
+## Control Error Binary Sensor
 
 ```yaml
 diagnostic_trouble_codes:
@@ -209,7 +205,7 @@ diagnostic_trouble_codes:
     codes: [ ]
 ```
 
-### Climate Entity
+## Climate Entity
 
 ```yaml
 hvac_modes: off, heat_cool, auto
@@ -266,7 +262,7 @@ quick_veto_start_date_time: null
 quick_veto_end_date_time: null
 ```
 
-### Circuit State Sensor
+## Circuit State Sensor
 
 ```yaml
 room_temperature_control_mode: THERMOSTAT_FUNCTION
@@ -277,7 +273,7 @@ heating_circuit_flow_setpoint_excess_offset: 0
 heat_demand_limited_by_outside_temperature: 19
 ```
 
-### Domestic Hot Water Entity
+## Domestic Hot Water Entity
 
 ```yaml
 min_temp: 35
