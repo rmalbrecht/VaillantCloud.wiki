@@ -8,9 +8,9 @@ This Home Assistant component interfaces with the myVAILLANT API (and branded ve
 
 This is a fork of the original [myPyllant Integration](https://github.com/signalkraft/mypyllant-component) from [Signalkraft](https://github.com/signalkraft) which seems to be unmaintained.
 
-!!! note
-    1. The developers are not affiliated with Vaillant, we take no responsibility for anything that happens to your devices because of this library
-    1. This integration is not compatible with systems that use sensoAPP and multiMATIC
+[!WARNING]
+The developers are not affiliated with Vaillant, we take no responsibility for anything that happens to your devices because of this library
+This integration is not compatible with systems that use sensoAPP and multiMATIC
 
 ## Installation
 
