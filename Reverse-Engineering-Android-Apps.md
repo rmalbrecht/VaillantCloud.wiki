@@ -39,8 +39,10 @@ You should see all API calls in mitmproxy's web interface on [http://127.0.0.1:8
     If you can log in, but the app reports an error, the unpinning didn't work.
     You can try [MagiskTrustUserCertson](https://github.com/NVISOsecurity/MagiskTrustUserCertson) if you have a rooted Android device.
 
+![android-proxy](https://github.com/user-attachments/assets/be1c2eae-18ab-4650-bf00-95b7c5b709d9)
+
 <figure markdown>
-![android-proxy](https://github.com/user-attachments/assets/fbf58fe0-6551-490c-b349-b77551af83ec)
+
  <figcaption><a target="_blank" href="https://www.digitalcitizen.life/how-add-proxy-server-wireless-connection-android/">Source: digitalcitizen.life</a></figcaption>
 </figure>
 
