@@ -40,8 +40,8 @@ You should see all API calls in mitmproxy's web interface on [http://127.0.0.1:8
     You can try [MagiskTrustUserCertson](https://github.com/NVISOsecurity/MagiskTrustUserCertson) if you have a rooted Android device.
 
 <figure markdown>
-  ![Android Proxy Settings](assets/android-proxy.png)
-  <figcaption><a target="_blank" href="https://www.digitalcitizen.life/how-add-proxy-server-wireless-connection-android/">Source: digitalcitizen.life</a></figcaption>
+![android-proxy](https://github.com/user-attachments/assets/fbf58fe0-6551-490c-b349-b77551af83ec)
+ <figcaption><a target="_blank" href="https://www.digitalcitizen.life/how-add-proxy-server-wireless-connection-android/">Source: digitalcitizen.life</a></figcaption>
 </figure>
 
 [^1]: The single-sign on gets handled in your browser, which uses certificate pinning as an added security measure
