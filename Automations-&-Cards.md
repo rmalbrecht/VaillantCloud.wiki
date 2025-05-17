@@ -1,7 +1,4 @@
-
-# Automations & Cards
-
-## Legionella Protection[^1]
+# Legionella Protection[^1]
 
 With the Home Assistant component, more flexible legionella protection is possible. You can tweak the time condition
 or the target temperature(s).
@@ -41,7 +38,7 @@ mode: single
 3. This is the duration. Make sure it covers the time period where your water heater is turned on
 4. This should be your regular water temperature
 
-## Turning off Water Heater with Climate Away Mode
+# Turning off Water Heater with Climate Away Mode
 
 With these two automations, your water heater turns on and off with the away mode of your climate entity.
 
@@ -91,7 +88,7 @@ mode: single
 1. Pick your climate entity
 2. Pick your water heater entity
 
-## Control Heating Schedule based on Solar Power
+# Control Heating Schedule based on Solar Power
 
 This automation delays heating until after sunrise on sunny days, to make the most of solar power.
 You could also use your water heater schedule, to boost tank temperature at the end of the day
@@ -125,13 +122,13 @@ mode: single
 3. Pick your climate entity
 4. Delays heating until 1,5h after sunrise
 
-## Climate Control Cards with Away Mode Datepickers
+# Climate Control Cards with Away Mode Datepickers
 
 This is a sample card configuration with climate & water heater controls, as well as a conditional switch
 for away mode that shows date pickers when away mode is enabled. You probably need to replace `home` and
 `zone_1` with your entity names.
 
-![img.png](assets/climate-cards.png)
+![climate-cards](https://github.com/user-attachments/assets/af235e4d-33bc-4ec3-a5db-8c869f44249c)
 
 You need the [Mushroom Cards](https://github.com/piitaya/lovelace-mushroom) addon.
 
