@@ -1,19 +1,18 @@
-[![VaillantCloud](https://github.com/user-attachments/assets/665fd059-7516-42ed-afea-e95c43a70883)]
+![VaillantCloud](https://github.com/user-attachments/assets/665fd059-7516-42ed-afea-e95c43a70883)
 
 # Getting Started
 
-Home Assistant component that interfaces with the myVAILLANT API
-(and branded versions of it, such as the MiGo Link app from Saunier Duval & Bulex).
-Uses the [myPyllant Python library](https://github.com/rmalbrecht/mypyllant).
+This Home Assistant component interfaces with the myVAILLANT API (and branded versions of it, such as the MiGo Link app from Saunier Duval & Bulex). It uses the [myPyllant Python library](https://github.com/rmalbrecht/mypyllant).
 
-## Installation
+# Fork
+
+This is a fork of the original [myPyllant Integration](https://github.com/signalkraft/mypyllant-component) from [Signalkraft](https://github.com/signalkraft) which seems to be unmaintained.
 
 !!! note
-
     1. The developers are not affiliated with Vaillant, we take no responsibility for anything that happens to your devices because of this library
     1. This integration is not compatible with systems that use sensoAPP and multiMATIC
 
-=== "HACS"
+## Installation
 
     1. [Install the Home Assistant Community Store (HACS)](https://hacs.xyz/docs/setup/download)
     2. Search for VaillantCloud in HACS :material-arrow-right: Integrations and download it
@@ -23,19 +22,6 @@ Uses the [myPyllant Python library](https://github.com/rmalbrecht/mypyllant).
     5. Sign in with the email & password you used in the myVAILLANT app (or MiGo app for Saunier Duval)
 
     Having problems? [Open an issue](https://github.com/rmalbrecht/VaillantCloud/issues/new).
-
-=== "Manual"
-    
-    1. Download [the latest release](https://github.com/rmalbrecht/VaillantCloud/releases)
-    2. Extract the `custom_components` folder to your Home Assistant's config folder, the resulting folder structure should
-       be `config/custom_components/VaillantCloud`
-    3. Restart Home Assistant
-    4. [Add VaillantCloud integration](https://my.home-assistant.io/redirect/config_flow_start/?domain=VaillantCloud), or go to
-       Settings :material-arrow-right: Devices & services :material-arrow-right: Add Integration
-    5. Sign in with the email & password you used in the myVAILLANT app (or MiGo app for Saunier Duval)
-
-    Having problems? [Open an issue](https://github.com/rmalbrecht/VaillantCloud/issues/new).
-
 
 ## Features
 
