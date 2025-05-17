@@ -1,4 +1,4 @@
-[![VaillantCloud](https://github.com/user-attachments/assets/665fd059-7516-42ed-afea-e95c43a70883)){ align=right width="25%" }]()
+[![VaillantCloud](https://github.com/user-attachments/assets/665fd059-7516-42ed-afea-e95c43a70883)]()
 
 # Getting Started
 
