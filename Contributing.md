@@ -1,4 +1,4 @@
-## Debugging
+# Debugging
 
 When debugging or reporting issues, turn on debug logging by adding this to your `configuration.yaml`
 and restarting Home Assistant:
@@ -16,26 +16,25 @@ and attach the logs when [creating an issue](https://github.com/rmalbrecht/myVai
 
 If you would like to see a value added to the integration, check if it's available when you [generate test data](#contributing-test-data).
 
-
-## Contributing Test Data
+# Contributing Test Data
 
 Because the myVAILLANT API isn't documented, you can help the development of this library by contributing test data:
 
-=== "Home Assistant Service"
+== "Home Assistant Service"
 
     Go to Developer Tools :material-arrow-right: Services and select `myVaillant.generate_test_data`.
     Then call the service and copy the resulting output.
 
     [![Open your Home Assistant instance and show your service developer tools with a specific service selected.](https://my.home-assistant.io/badges/developer_call_service.svg)](https://my.home-assistant.io/redirect/developer_call_service/?service=myVaillant.generate_test_data)
 
-=== "Shell"
+== "Shell"
 
     ```shell
     python3 -m myVaillant.tests.generate_test_data -h
     python3 -m myVaillant.tests.generate_test_data username password brand --country country
     ```
 
-=== "Docker"
+== "Docker"
 
     ```shell
     docker run -v $(pwd)/test_data:/build/src/myVaillant/tests/json -ti ghcr.io/signalkraft/myVaillant:latest python3 -m myVaillant.tests.generate_test_data username password brand --country country
@@ -46,7 +45,7 @@ Because the myVAILLANT API isn't documented, you can help the development of thi
 You can then either create a PR with the created folder, or zip it
 and [attach it to an issue](https://github.com/rmalbrecht/myVaillant/issues/new/choose).
 
-## Contributing to the HA Component
+# Contributing to the HA Component
 
 !!! warning
 
@@ -75,12 +74,12 @@ pip install -e ../myVaillant
 
 Now you can modify `myVaillant/src` and directly develop against these changes in `VaillantCloud`.
 
-### VSCode Dev Container
+## VSCode Dev Container
 
 There's also a VSCode dev container available in `.devcontainer.json`, provided
 by [github.com/ml1nk](https://github.com/ml1nk).
 
-### Testing in Docker
+## Testing in Docker
 
 To test your changes, you can spin up a quick Docker environment:
 
@@ -96,7 +95,7 @@ The integration should be configured and show entities on the default dashboard.
 ![default-dashboard](https://github.com/user-attachments/assets/45111119-800b-464f-b1b4-086d8be48b06)
 
 
-## Contributing to the underlying myVaillant library
+# Contributing to the underlying myVaillant library
 
 !!! warning
 
@@ -114,7 +113,7 @@ pre-commit install
 git commit -m ...  # Code formatting, analysis, and tests are run automatically before the commit
 ```
 
-### Supporting new Countries
+## Supporting new Countries
 
 The myVAILLANT app uses Keycloak and OIDC for authentication, with a realm for each country and brand.
 There is a script to check which countries are supported:
@@ -131,13 +130,13 @@ into [src/myVaillant/const.py](https://github.com/rmalbrecht/myVaillant/blob/mai
         show_source: true
         heading_level: 0
 
-### Adding new API endpoints
+## Adding new API endpoints
 
 If your myVAILLANT app has more features than this integration, chances are you have a more complex system then me.
 You can reverse engineer the API endpoints and open an issue with the requests + responses.
 See [Reverse Engineering](3-reverse-engineering.md) for a tutorial.
 
-### Running commands on your Home Assistant installation in Docker
+## Running commands on your Home Assistant installation in Docker
 
 If you're using this component in a Home Assistant installation that uses docker compose, you can run these commands
 directly (from the folder that contains your `docker-compose.yml`):
@@ -149,7 +148,7 @@ docker compose cp homeassistant:<testdata folder> .
 # Test data will be copied to your current directory
 ```
 
-## Acknowledgements
+# Acknowledgements
 
 * Auth is loosely based on [ioBroker.vaillant](https://github.com/TA2k/ioBroker.vaillant)
 * Most API endpoints are reverse-engineered from the myVaillant app, using [mitmproxy](https://github.com/mitmproxy/mitmproxy)
