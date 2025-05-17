@@ -1,11 +1,3 @@
----
-description: Contribution guide with setup & test instructions
-hide:
-  - navigation
----
-
-# Contributing
-
 ## Debugging
 
 When debugging or reporting issues, turn on debug logging by adding this to your `configuration.yaml`
@@ -15,44 +7,44 @@ and restarting Home Assistant:
 logger:
   default: warning
   logs:
-    custom_components.mypyllant: debug
-    myPyllant: debug
+    custom_components.myVaillant: debug
+    myVaillant: debug
 ```
 
 Then you can check for errors in [System :material-arrow-right: Logs](https://my.home-assistant.io/redirect/logs/)
-and attach the logs when [creating an issue](https://github.com/signalkraft/mypyllant-component/issues/new?assignees=&labels=&projects=&template=bug_report.md&title=).
+and attach the logs when [creating an issue](https://github.com/rmalbrecht/myVaillant-component/issues/new?assignees=&labels=&projects=&template=bug_report.md&title=).
 
 If you would like to see a value added to the integration, check if it's available when you [generate test data](#contributing-test-data).
 
 
-### Contributing Test Data
+## Contributing Test Data
 
 Because the myVAILLANT API isn't documented, you can help the development of this library by contributing test data:
 
 === "Home Assistant Service"
 
-    Go to Developer Tools :material-arrow-right: Services and select `mypyllant.generate_test_data`.
+    Go to Developer Tools :material-arrow-right: Services and select `myVaillant.generate_test_data`.
     Then call the service and copy the resulting output.
 
-    [![Open your Home Assistant instance and show your service developer tools with a specific service selected.](https://my.home-assistant.io/badges/developer_call_service.svg)](https://my.home-assistant.io/redirect/developer_call_service/?service=mypyllant.generate_test_data)
+    [![Open your Home Assistant instance and show your service developer tools with a specific service selected.](https://my.home-assistant.io/badges/developer_call_service.svg)](https://my.home-assistant.io/redirect/developer_call_service/?service=myVaillant.generate_test_data)
 
 === "Shell"
 
     ```shell
-    python3 -m myPyllant.tests.generate_test_data -h
-    python3 -m myPyllant.tests.generate_test_data username password brand --country country
+    python3 -m myVaillant.tests.generate_test_data -h
+    python3 -m myVaillant.tests.generate_test_data username password brand --country country
     ```
 
 === "Docker"
 
     ```shell
-    docker run -v $(pwd)/test_data:/build/src/myPyllant/tests/json -ti ghcr.io/signalkraft/mypyllant:latest python3 -m myPyllant.tests.generate_test_data username password brand --country country
+    docker run -v $(pwd)/test_data:/build/src/myVaillant/tests/json -ti ghcr.io/signalkraft/myVaillant:latest python3 -m myVaillant.tests.generate_test_data username password brand --country country
     ```
     
     With docker, the results will be put into `test_data/`.
 
 You can then either create a PR with the created folder, or zip it
-and [attach it to an issue](https://github.com/signalkraft/myPyllant/issues/new/choose).
+and [attach it to an issue](https://github.com/signalkraft/myVaillant/issues/new/choose).
 
 ## Contributing to the HA Component
 
@@ -60,7 +52,7 @@ and [attach it to an issue](https://github.com/signalkraft/myPyllant/issues/new/
 
     You need at least Python 3.10.
 
-Fork and clone the [VaillantCloud repository](https://github.com/signalkraft/mypyllant-component), then from
+Fork and clone the [VaillantCloud repository](https://github.com/rmalbrecht/VaillantCloud), then from
 within the directory run:
 
 ```shell
@@ -72,16 +64,16 @@ pre-commit install
 git commit -m ...  # Code formatting, analysis, and tests are run automatically before the commit
 ```
 
-If you also need to modify the underlying [myPyllant library](https://github.com/signalkraft/mypyllant),
+If you also need to modify the underlying [myVaillant library](https://github.com/rmalbrecht/myVaillant),
 clone & install it in editable mode in `VaillantCloud`:
 
 ```shell
 # From within the VaillantCloud directory
-git clone https://github.com/signalkraft/myPyllant.git ../myPyllant
-pip install -e ../myPyllant
+git clone https://github.com/rmalbrecht/myVaillant.git ../myVaillant
+pip install -e ../myVaillant
 ```
 
-Now you can modify `myPyllant/src` and directly develop against these changes in `VaillantCloud`.
+Now you can modify `myVaillant/src` and directly develop against these changes in `VaillantCloud`.
 
 ### VSCode Dev Container
 
@@ -103,13 +95,13 @@ The integration should be configured and show entities on the default dashboard.
 
 ![Default Dashboard Screenshot](assets/default-dashboard.png)
 
-## Contributing to the underlying myPyllant library
+## Contributing to the underlying myVaillant library
 
 !!! warning
 
     You need at least Python 3.10
 
-Fork and clone the [myPyllant repository](https://github.com/signalkraft/myPyllant), then from within the directory run:
+Fork and clone the [myVaillant repository](https://github.com/rmalbrecht/myVaillant), then from within the directory run:
 
 ```shell
 python3 -m venv .venv
@@ -127,13 +119,13 @@ The myVAILLANT app uses Keycloak and OIDC for authentication, with a realm for e
 There is a script to check which countries are supported:
 
 ```shell
-python3 -m myPyllant.tests.find_countries
+python3 -m myVaillant.tests.find_countries
 ```
 
 Copy the resulting dictionary
-into [src/myPyllant/const.py](https://github.com/signalkraft/myPyllant/blob/main/src/myPyllant/const.py)
+into [src/myVaillant/const.py](https://github.com/rmalbrecht/myVaillant/blob/main/src/myVaillant/const.py)
 
-::: myPyllant.tests.find_countries.main
+::: myVaillant.tests.find_countries.main
     options:
         show_source: true
         heading_level: 0
@@ -150,7 +142,7 @@ If you're using this component in a Home Assistant installation that uses docker
 directly (from the folder that contains your `docker-compose.yml`):
 
 ```shell
-docker compose exec homeassistant python3 -m myPyllant.tests.generate_test_data username password brand --country country
+docker compose exec homeassistant python3 -m myVaillant.tests.generate_test_data username password brand --country country
 # Note the output folder
 docker compose cp homeassistant:<testdata folder> .
 # Test data will be copied to your current directory
