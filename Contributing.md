@@ -93,7 +93,7 @@ password `test`.
 
 The integration should be configured and show entities on the default dashboard.
 
-![Default Dashboard Screenshot](assets/default-dashboard.png)
+![default-dashboard](https://github.com/user-attachments/assets/fc3bb5b5-1a8e-44dd-95d3-24f70e33ea82)
 
 ## Contributing to the underlying myVaillant library
 
