@@ -1,5 +1,3 @@
-# Services
-
 There are custom services for almost every functionality of the myVAILLANT app:
 
 | Name                                                                                                                                                          | Description                                                                     | Target       | Fields                                      |
@@ -27,7 +25,7 @@ interactive UI.
 
 [![Open your Home Assistant instance and show your service developer tools with a specific service selected.](https://my.home-assistant.io/badges/developer_call_service.svg)](https://my.home-assistant.io/redirect/developer_call_service/?service=mypyllant.set_holiday)
 
-## Exporting Data
+# Exporting Data
 
 * [mypyllant.report](https://my.home-assistant.io/redirect/developer_call_service/?service=mypyllant.report) for
   exporting yearly energy reports (in CSV format)
@@ -36,7 +34,7 @@ interactive UI.
 * [mypyllant.generate_test_data](https://my.home-assistant.io/redirect/developer_call_service/?service=mypyllant.generate_test_data)
   for generating test data to contribute to the [myPyllant library](https://github.com/rmalbrecht/myVaillant)
 
-## Setting a Time Program
+# Setting a Time Program
 
 The following services can be used to set time programs:
 
