@@ -1,10 +1,3 @@
----
-description: Home Assistant services to control your myVAILLANT devices
-hide:
-  - navigation
-  - toc
----
-
 # Services
 
 There are custom services for almost every functionality of the myVAILLANT app:
@@ -30,7 +23,7 @@ Additionally, there are home assistant's built in services for climate controls,
 Search for "myvaillant" in Developer Tools :material-arrow-right: Services in your Home Assistant instance to get the full list plus an
 interactive UI.
 
-![Services Screenshot](assets/services.png)
+![services](https://github.com/user-attachments/assets/421c139b-414b-4c94-8046-f0aad5787d8c)
 
 [![Open your Home Assistant instance and show your service developer tools with a specific service selected.](https://my.home-assistant.io/badges/developer_call_service.svg)](https://my.home-assistant.io/redirect/developer_call_service/?service=mypyllant.set_holiday)
 
@@ -41,7 +34,7 @@ interactive UI.
 * [mypyllant.export](https://my.home-assistant.io/redirect/developer_call_service/?service=mypyllant.export) for
   exporting raw data of your system
 * [mypyllant.generate_test_data](https://my.home-assistant.io/redirect/developer_call_service/?service=mypyllant.generate_test_data)
-  for generating test data to contribute to the [myPyllant library](https://github.com/signalkraft/mypyllant)
+  for generating test data to contribute to the [myPyllant library](https://github.com/rmalbrecht/myVaillant)
 
 ## Setting a Time Program
 
