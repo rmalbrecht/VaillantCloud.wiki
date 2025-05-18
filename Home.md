@@ -6,7 +6,7 @@ This Home Assistant component interfaces with the myVAILLANT API (and branded ve
 
 # Fork
 
-This is a fork of the original [myPyllant Integration](https://github.com/signalkraft/mypyllant-component) from [Signalkraft](https://github.com/signalkraft) which seems to be unmaintained.
+This is a fork of the original [myPyllant Integration](https://github.com/signalkraft/mypyllant-component) from [Signalkraft](https://github.com/signalkraft). I changed the integrations and libraries names to avoid collisions.
 
 ## Installation
 
