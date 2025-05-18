@@ -8,18 +8,15 @@ This Home Assistant component interfaces with the myVAILLANT API (and branded ve
 
 This is a fork of the original [myPyllant Integration](https://github.com/signalkraft/mypyllant-component) from [Signalkraft](https://github.com/signalkraft). I changed the integrations and libraries names to avoid collisions.
 
-## Installation
+# Installation
 
-    1. [Install the Home Assistant Community Store (HACS)](https://hacs.xyz/docs/setup/download)
-    2. Search for VaillantCloud in HACS :material-arrow-right: Integrations and download it
+    1. Install the Home Assistant Community Store (HACS)
+    2. Search for VaillantCloud Integrations in HACS and download it
     3. Restart Home Assistant
-    4. [Add VaillantCloud integration](https://my.home-assistant.io/redirect/config_flow_start/?domain=VaillantCloud), or go to
-       Settings :material-arrow-right: Devices & services :material-arrow-right: Add Integration
+    4. Add the VaillantCloud integration
     5. Sign in with the email & password you used in the myVAILLANT app (or MiGo app for Saunier Duval)
 
-    Having problems? [Open an issue](https://github.com/rmalbrecht/VaillantCloud/issues/new).
-
-## Features
+# Features
 
 <div class="grid cards" markdown>
 
@@ -77,7 +74,7 @@ This is a fork of the original [myPyllant Integration](https://github.com/signal
 
 ![Default Dashboard Screenshot](assets/default-dashboard.png)
 
-## Tested Setups
+# Tested Setups
 
 * Vaillant aroTHERM plus heatpump + sensoCOMFORT VRC 720 + sensoNET VR 921
 * Vaillant ECOTEC PLUS boiler + VR940F + sensoCOMFORT
@@ -89,11 +86,11 @@ This is a fork of the original [myPyllant Integration](https://github.com/signal
 * Bulex Thema Condens F30/35 + Red 5 + MiPro Sense + MiLink v3
 
 
-## Options
+# Options
 
 After setting up the integration, you can configure it further in Settings :material-arrow-right: Devices & Services :material-arrow-right: myVAILLANT :material-arrow-right: Configure.
 
-### Seconds between updates
+## Seconds between updates
 
 :   Wait interval between updating (most) sensors. The energy data and efficiency sensors are controlled by the next option.
     Setting this too low can cause "quota exceeded" errors.
@@ -102,7 +99,7 @@ After setting up the integration, you can configure it further in Settings :mate
     
     :material-cog: Default is 60 seconds.
 
-### Seconds between energy data updates
+## Seconds between energy data updates
 
 :   Wait interval between updating sensors with hourly data. Default is off, because querying for energy data can get
     you blocked by Vaillant quite easily ("quota exceeded" errors).
@@ -133,14 +130,14 @@ After setting up the integration, you can configure it further in Settings :mate
     
     :material-cog: Default is off.
 
-### Delay in seconds before refreshing data after updates
+## Delay in seconds before refreshing data after updates
 
 :   How long to wait between making a request (i.e. setting target temperature) and refreshing data.
     The Vaillant API takes some time to return the updated values. Setting this too low will return the old values.
     
     :material-cog: Default is 5 seconds.
 
-### Default duration in hours for quick veto
+## Default duration in hours for quick veto
 
 :   When setting the temperature with the climate controls, the integration uses the "quick veto" feature of the myVAILLANT
     app by default.
@@ -149,19 +146,19 @@ After setting up the integration, you can configure it further in Settings :mate
 
     :material-cog: Default is 3 hours.
 
-### Default duration in days for away mode
+## Default duration in days for away mode
 
 :   When the away mode preset is activated, this duration is used to for the end date.
 
     :material-cog: Default is 365 days.
 
-### Default temperature setpoint for away mode
+## Default temperature setpoint for away mode
 
 :   When away mode is activated without a temperature (for example with the away mode switch), this value is set for all zones.
 
     :material-cog: Default is 10.0°C.
 
-### Temperature controls overwrite time program instead of setting quick veto
+## Temperature controls overwrite time program instead of setting quick veto
 
 :   When raising or lowering the desired temperature in the myVAILLANT app, it sets a quick veto mode for a limited time
     with that new temperature, if the zone is in time controlled mode. If you want to permanently change the desired
@@ -176,7 +173,7 @@ After setting up the integration, you can configure it further in Settings :mate
     
         If quick veto is active, the climate controls will always set the quick veto temperature.
 
-### Fetch real-time statistics (not supported on every system)
+## Fetch real-time statistics (not supported on every system)
 
 :   Fetches real-time statistics from the system. This includes on/off cycles and operation time.
     if you see 404 errors in your logs after enabling this, your system doesn't support this data.
@@ -184,7 +181,7 @@ After setting up the integration, you can configure it further in Settings :mate
 
     :material-cog: Default is off.
 
-### Fetch real-time power usage (not supported on every system)
+## Fetch real-time power usage (not supported on every system)
 
 :   Fetches real-time power usage of the system.
     if you see 404 errors in your logs after enabling this, your system doesn't support this data.
@@ -192,97 +189,45 @@ After setting up the integration, you can configure it further in Settings :mate
 
     :material-cog: Default is off.
 
-### Country
+## Country
 
 :   The country you registered your myVAILLANT account in. The list of options is limited to known supported countries.
 
-### Brand
+## Brand
 
 :   Brand of your HVAC equipment and app, pick Saunier Duval if you use the MiGo Link app.
 
-## Supported Brands & Countries
+# Supported Brands & Countries
 
 !!! note "Missing a Country?"
 
-    If a country is missing, please [open an issue](https://github.com/rmalbrecht/VaillantCloud/issues/new/)
-    or [contribute a new country to the myPyllant library](3-contributing.md#supporting-new-countries).
+    If a country is missing, please open a pull request agains the myVaillant library.
 
-- Vaillant
-    - Albania
-    - Austria
-    - Belgium
-    - Bulgaria
-    - Croatia
-    - Czechia
-    - Denmark
-    - Estonia
-    - Finland
-    - France
-    - Georgia
-    - Germany
-    - Greece
-    - Hungary
-    - Italy
-    - Latvia
-    - Lithuania
-    - Luxembourg
-    - Netherlands
-    - Norway
-    - Poland
-    - Portugal
-    - Romania
-    - Serbia
-    - Slovakia
-    - Slovenia
-    - Spain
-    - Sweden
-    - Switzerland
-    - Ukraine
-    - United Kingdom
-    - Uzbekistan
-- Saunier Duval
-    - Austria
-    - Czechia
-    - Finland
-    - France
-    - Greece
-    - Hungary
-    - Italy
-    - Lithuania
-    - Poland
-    - Portugal
-    - Romania
-    - Slovakia
-    - Spain
-- Bulex
-    - Does not support country selection, just leave the option empty
+# Known Issues
 
-## Known Issues
-
-### Lack of Test Data for Different Systems
+## Lack of Test Data for Different Systems
 
 Your HVAC system might differ from the ones in [Tested Setups](#tested-setups) above.
 If you don't see any entities, or get an error during setup, please check [Debugging](3-contributing.md#debugging) and
 create an issue.
 With debugging enabled, there's a chance to find the culprit in the data returned by the myVAILLANT API and fix it.
 
-### Vaillant API is occasionally unavailable
+## Vaillant API is occasionally unavailable
 
 The API this integration uses sometimes goes down. Before reporting an issue, check if the myVAILLANT app works normally.
 If it doesn't, there's nothing we can do about it.
 
-### Some features that are available on the controller or in the maintenance settings are not available
+## Some features that are available on the controller or in the maintenance settings are not available
 
 If you would like to request a new feature, please check that it's available in the myVAILLANT app first.
 Some data (for example quiet mode or legionella protection) are not available in the app, and therefore
 can't be supported by this integration.
 
-### The modes in Home Assistant and the myVAILLANT app don't match
+## The modes in Home Assistant and the myVAILLANT app don't match
 
 Home Assistant has certain pre-defined modes, that can't be changed.
-[Check the mapping of modes](2-entities.md#climate-entities) between Home Assistant and myVAILLANT.
 
-### Energy & Efficiency Sensors are delayed / incomplete / behave oddly around midnight
+## Energy & Efficiency Sensors are delayed / incomplete / behave oddly around midnight
 
 How Vaillant reports energy data, and how Home Assistant deals with sensor data is not a good match:
 
@@ -300,8 +245,7 @@ Home Assistant would need to allow setting a timestamp with each new energy valu
 The delay would still be there, but at least the values would be displayed at the correct time.
 
 You can lower the update interval for fetching energy data, to minimize the delay between Vaillant's updates and HA.
-See [Options](#seconds-between-energy-data-updates). But it's not recommended, since it's a lot of data to fetch
-and Vaillant may ban you temporarily with 'quota exceeded' errors.
+But it's not recommended, since it's a lot of data to fetch and Vaillant may ban you temporarily with 'quota exceeded' errors.
 
 To fix data loss around midnight, the integration could fetch a longer period of time (for example a whole month).
 But then the sensor would no longer show a daily total, which would potentially mess with users' setups.
