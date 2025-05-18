@@ -6,7 +6,7 @@ Creating a hotspot from the Android device also works.
 
 1. Run mitmproxy
    ```shell
-   brew install mitem
+   brew install mitm
    mitmproxy -p 8080
    ```
 2. In your Android WI-FI settings set a manual proxy to the IP of the device running mitmproxy on port 8080.
