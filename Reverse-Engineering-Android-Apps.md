@@ -4,11 +4,12 @@ Any Android app that makes HTTPS API requests (in this case to the myVAILLANT AP
 with an Android device and a laptop / PC that runs ADB. Both need to be on the same network.
 Creating a hotspot from the Android device also works.
 
-1. [Run mitmproxy](https://docs.mitmproxy.org/stable/overview-installation/) on your laptop, for example in Docker: 
+1. Run mitmproxy
    ```shell
-   docker run --rm -it -v ~/.mitmproxy:/home/mitmproxy/.mitmproxy -p 0.0.0.0:8080:8080 -p 127.0.0.1:8081:8081 mitmproxy/mitmproxy mitmweb --web-host 0.0.0.0
+   brew install mitem
+   mitmproxy -p 8080
    ```
-2. In your Android WI-FI settings (see screenshot below) set a manual proxy to the IP of the device running mitmproxy on port 8080.
+2. In your Android WI-FI settings set a manual proxy to the IP of the device running mitmproxy on port 8080.
    Add a bypass for `identity.vaillant-group.com`[^1]
 3. Visit [mitm.it](http://mitm.it/) on your Android device, download the CA cert & install it through the settings app
 4. Install [ADB](https://www.xda-developers.com/install-adb-windows-macos-linux/) on your laptop and connect your Android device to USB in debug mode
