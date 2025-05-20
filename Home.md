@@ -189,7 +189,7 @@ After setting up the integration, you can configure it further in Settings &rarr
     if you see 404 errors in your logs after enabling this, your system doesn't support this data.
     It's best to turn it off again.
 
-   :gear: Default is off.
+   <i class="material-icons">settings</i> Default is off.
 
 
 
