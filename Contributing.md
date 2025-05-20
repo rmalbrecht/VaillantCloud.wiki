@@ -11,7 +11,7 @@ logger:
     myVaillant: debug
 ```
 
-Then you can check for errors in [System :material-arrow-right: Logs](https://my.home-assistant.io/redirect/logs/)
+Then you can check for errors in [System :arrow_right: Logs](https://my.home-assistant.io/redirect/logs/)
 and attach the logs when [creating an issue](https://github.com/rmalbrecht/myVaillant-component/issues/new?assignees=&labels=&projects=&template=bug_report.md&title=).
 
 If you would like to see a value added to the integration, check if it's available when you [generate test data](#contributing-test-data).
