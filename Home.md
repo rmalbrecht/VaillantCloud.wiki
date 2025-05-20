@@ -66,9 +66,7 @@ This is a fork of the original [myPyllant Integration](https://github.com/signal
 
 </div>
 
-![Default Dashboard Screenshot](
-![image](https://github.com/user-attachments/assets/0384bb70-7f9b-4c85-86ec-9c6fc3801e46)
-)
+![image](https://github.com/user-attachments/assets/5a21b73e-2ff6-4c1e-a06b-4bda6cb94100)
 
 # Tested Setups
 * Vaillant aroTHERM plus heatpump + sensoCOMFORT VRC 720 + sensoNET VR 921
