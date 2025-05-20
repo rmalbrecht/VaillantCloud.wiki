@@ -178,7 +178,9 @@ By default, this integration has the same behavior. But when enabling this optio
 
 # Supported Brands & Countries
 
-**!!! note "Missing a Country?"**
+### **!!! note**
+
+**"Missing a Country?"****
 
 If a country is missing, please open a pull request agains the myVaillant library.
 
