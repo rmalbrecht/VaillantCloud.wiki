@@ -19,7 +19,7 @@ This is a fork of the original [myPyllant Integration](https://github.com/signal
 
 <div class="grid cards" markdown>
 
-*    :material-sun-snowflake-variant:{ .lg .middle } Climate Controls
+*    :snowflake::sunny: Climate Controls
 
      ---
 
@@ -33,7 +33,7 @@ This is a fork of the original [myPyllant Integration](https://github.com/signal
      Control operating modes, target temperature, and presets such as holiday more or quick veto
      [&rarr; Read more](https://github.com/rmalbrecht/VaillantCloud/wiki/Entities#climate-entities)
 
-*    :material-calendar-sync:{ .lg .middle } Change Schedules
+*    :calendar: Change Schedules
 
      ---
 
@@ -49,7 +49,7 @@ This is a fork of the original [myPyllant Integration](https://github.com/signal
 
      [&rarr; Read more](https://github.com/rmalbrecht/VaillantCloud/wiki/Entities#sample-entities)
 
-*    :material-hammer-screwdriver:{ .lg .middle } Diagnostic Data
+*    :hammer: Diagnostic Data
 
      ---
 
