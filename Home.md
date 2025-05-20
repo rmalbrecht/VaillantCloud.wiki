@@ -20,7 +20,12 @@ This is a fork of the original [myPyllant Integration](https://github.com/signal
 
 <div class="grid cards" markdown>
 
-*    :material-sun-snowflake-variant:{ .lg .middle } Climate Controls
+| *    :material-sun-snowflake-variant:{ .lg .middle } Climate Controls | *    :material-thermostat-auto:{ .lg .middle } Set Modes & Temperatures |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+
+
 
      ---
 
@@ -28,7 +33,7 @@ This is a fork of the original [myPyllant Integration](https://github.com/signal
 
      [&rarr; Read more](https://github.com/rmalbrecht/VaillantCloud/wiki/Entities#sample-entities)
 
-*    :material-thermostat-auto:{ .lg .middle } Set Modes & Temperatures
+
 
      ---
 
