@@ -198,7 +198,7 @@ After setting up the integration, you can configure it further in Settings &rarr
 ## Lack of Test Data for Different Systems
 
 Your HVAC system might differ from the ones in [Tested Setups](#tested-setups) above.
-If you don't see any entities, or get an error during setup, please check [Debugging](3-contributing.md#debugging) and
+If you don't see any entities, or get an error during setup, please check [Debugging](https://github.com/rmalbrecht/VaillantCloud/wiki/Contributing#debugging) and
 create an issue.
 With debugging enabled, there's a chance to find the culprit in the data returned by the myVAILLANT API and fix it.
 
