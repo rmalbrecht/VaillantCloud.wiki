@@ -189,7 +189,7 @@ After setting up the integration, you can configure it further in Settings &rarr
     if you see 404 errors in your logs after enabling this, your system doesn't support this data.
     It's best to turn it off again.
 
-   (https://github.githubassets.com/images/icons/emoji/unicode/2699.png) Default is off.
+   ![image](https://github.com/user-attachments/assets/f9e5064e-afe3-4e20-a8a2-a2b5241b9aff) Default is off.
 
 ## Country
 
