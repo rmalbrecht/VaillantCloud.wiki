@@ -191,7 +191,14 @@ After setting up the integration, you can configure it further in Settings &rarr
 
    <span class="material-icons">
 settings
-</span> Default is off.
+</span> 
+
+<div align="center">
+  <img src="..." height="100" />
+
+</div>
+
+Default is off.
 
 
 
