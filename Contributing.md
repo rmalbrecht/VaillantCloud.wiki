@@ -47,7 +47,7 @@ and [attach it to an issue](https://github.com/rmalbrecht/myVaillant/issues/new/
 
 # Contributing to the HA Component
 
-**### !!! warning**
+### **!!! warning**
 
     **You need at least Python 3.10.**
 
