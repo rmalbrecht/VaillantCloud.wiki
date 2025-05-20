@@ -26,7 +26,7 @@ This is a fork of the original [myPyllant Integration](https://github.com/signal
 
      Supports climate & hot water controls, as well as ventilation and circulation pumps
 
-     [:&rarr;: Read more](2-entities.md#sample-entities)
+     [&rarr; Read more](2-entities.md#sample-entities)
 
 *    :material-thermostat-auto:{ .lg .middle } Set Modes & Temperatures
 
@@ -34,7 +34,7 @@ This is a fork of the original [myPyllant Integration](https://github.com/signal
 
      Control operating modes, target temperature, and presets such as holiday more or quick veto
 
-     [:material-arrow-right: Read more](2-entities.md#climate-entities)
+     [&rarr; Read more](2-entities.md#climate-entities)
 
 *    :material-calendar-sync:{ .lg .middle } Change Schedules
 
