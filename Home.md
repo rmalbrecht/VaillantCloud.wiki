@@ -83,12 +83,11 @@ After setting up the integration, you can configure it further in Settings &rarr
 
 ## Seconds between updates
 
-:   Wait interval between updating (most) sensors. The energy data and efficiency sensors are controlled by the next option.
-    Setting this too low can cause "quota exceeded" errors.
+:Wait interval between updating (most) sensors. The energy data and efficiency sensors are controlled by the next option. Setting this too low can cause "quota exceeded" errors.
 
-    You should restart Home Assistant after changing this setting.
+You should restart Home Assistant after changing this setting.
     
-    :gear: Default is 60 seconds.
+:gear: Default is 60 seconds.
 
 ## Seconds between energy data updates
 
@@ -98,20 +97,20 @@ Most users seem to be OK with 7200s (2 hours) or more.
 
 You can also schedule your own updates with an automation, for example once a day just before midnight:
     
-    ```yaml
-    description: "Update VaillantCloud energy data at midnight"
-    mode: single
-    triggers:
-      - trigger: time
-        at: "23:59:00"
-    conditions: []
-    actions:
-        - action: homeassistant.update_entity
-          metadata: {}
-          data:
-            entity_id:
-              - sensor.home_heating_energy_efficiency
-    ```
+```yaml
+description: "Update VaillantCloud energy data at midnight"
+mode: single
+triggers:
+  - trigger: time
+    at: "23:59:00"
+conditions: []
+actions:
+    - action: homeassistant.update_entity
+      metadata: {}
+      data:
+        entity_id:
+          - sensor.home_heating_energy_efficiency
+```
 
 You only need to update one of the energy entities, all of the other ones will automatically update as well. To reduce API queries and avoid getting blocked, you should disable energy entities in HA that you are not interested in.
 
@@ -121,29 +120,27 @@ You should restart Home Assistant after changing this setting.
 
 ## Delay in seconds before refreshing data after updates
 
-:   How long to wait between making a request (i.e. setting target temperature) and refreshing data.
-    The Vaillant API takes some time to return the updated values. Setting this too low will return the old values.
+:How long to wait between making a request (i.e. setting target temperature) and refreshing data. The Vaillant API takes some time to return the updated values. Setting this too low will return the old values.
     
 :gear: Default is 5 seconds.
 
 ## Default duration in hours for quick veto
 
-:   When setting the temperature with the climate controls, the integration uses the "quick veto" feature of the myVAILLANT
-    app by default.
+:When setting the temperature with the climate controls, the integration uses the "quick veto" feature of the myVAILLANT app by default.
     
-    With this option you can set for how long the temperature should stay set, before returning to the default value.
+With this option you can set for how long the temperature should stay set, before returning to the default value.
 
 :gear: Default is 3 hours.
 
 ## Default duration in days for away mode
 
-:   When the away mode preset is activated, this duration is used to for the end date.
+:When the away mode preset is activated, this duration is used to for the end date.
 
 :gear: Default is 365 days.
 
 ## Default temperature setpoint for away mode
 
-:   When away mode is activated without a temperature (for example with the away mode switch), this value is set for all zones.
+:When away mode is activated without a temperature (for example with the away mode switch), this value is set for all zones.
 
 :gear: Default is 10.0°C.
 
@@ -157,11 +154,11 @@ By default, this integration has the same behavior. But when enabling this optio
 
     ### !!! note
     
-        **If quick veto is active, the climate controls will always set the quick veto temperature.**
+**If quick veto is active, the climate controls will always set the quick veto temperature.**
 
 ## Fetch real-time statistics (not supported on every system)
 
-:   Fetches real-time statistics from the system. This includes on/off cycles and operation time. If you see 404 errors in your logs after enabling this, your system doesn't support this data. It's best to turn it off again.
+:Fetches real-time statistics from the system. This includes on/off cycles and operation time. If you see 404 errors in your logs after enabling this, your system doesn't support this data. It's best to turn it off again.
 
 :gear: Default is off.
 
@@ -181,8 +178,9 @@ By default, this integration has the same behavior. But when enabling this optio
 
 # Supported Brands & Countries
 
-!!! note "Missing a Country?"
-    If a country is missing, please open a pull request agains the myVaillant library.
+**!!! note "Missing a Country?"**
+
+If a country is missing, please open a pull request agains the myVaillant library.
 
 # Known Issues
 
