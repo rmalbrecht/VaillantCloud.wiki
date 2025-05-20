@@ -49,7 +49,7 @@ and [attach it to an issue](https://github.com/rmalbrecht/myVaillant/issues/new/
 
 ### **!!! warning**
 
-    **You need at least Python 3.10.**
+**You need at least Python 3.10.**
 
 Fork and clone the [VaillantCloud repository](https://github.com/rmalbrecht/VaillantCloud), then from
 within the directory run:
