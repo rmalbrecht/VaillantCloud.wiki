@@ -37,7 +37,7 @@ python3 -m myVaillant.tests.generate_test_data username password brand --country
 == "Docker"
 
 ```shell
-docker run -v $(pwd)/test_data:/build/src/myVaillant/tests/json -ti ghcr.io/signalkraft/myVaillant:latest python3 -m myVaillant.tests.generate_test_data username password brand --country country
+docker run -v $(pwd)/test_data:/build/src/myVaillant/tests/json -ti ghcr.io/rmalbrecht/myVaillant:latest python3 -m myVaillant.tests.generate_test_data 'username' 'password' brand --country 
 ```
     
 With docker, the results will be put into `test_data/`.
