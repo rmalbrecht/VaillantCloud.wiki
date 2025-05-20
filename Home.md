@@ -26,7 +26,7 @@ This is a fork of the original [myPyllant Integration](https://github.com/signal
 
      Supports climate & hot water controls, as well as ventilation and circulation pumps
 
-     [&rarr; Read more](2-entities.md#sample-entities)
+     [&rarr; Read more](https://github.com/rmalbrecht/VaillantCloud/wiki/Entities#sample-entities)
 
 *    :material-thermostat-auto:{ .lg .middle } Set Modes & Temperatures
 
@@ -34,7 +34,7 @@ This is a fork of the original [myPyllant Integration](https://github.com/signal
 
      Control operating modes, target temperature, and presets such as holiday more or quick veto
 
-     [&rarr; Read more](2-entities.md#climate-entities)
+     [&rarr; Read more](https://github.com/rmalbrecht/VaillantCloud/wiki/Entities#climate-entities)
 
 *    :material-calendar-sync:{ .lg .middle } Change Schedules
 
@@ -51,7 +51,7 @@ This is a fork of the original [myPyllant Integration](https://github.com/signal
 
      Track sensor information of devices, such as temperature, humidity, operating mode, energy usage, or energy efficiency
 
-    [:material-arrow-right: Read more](2-entities.md#sample-entities)
+    [&rarr; Read more](https://github.com/rmalbrecht/VaillantCloud/wiki/Entities#sample-entities)
 
 *    :material-hammer-screwdriver:{ .lg .middle } Diagnostic Data
 
@@ -60,7 +60,7 @@ This is a fork of the original [myPyllant Integration](https://github.com/signal
      See diagnostic information, such as flow temperature, firmware versions, or water pressure.
      Even values that are not available in the app, such as the current heating curve.
 
-     [:material-arrow-right: Read more](2-entities.md#extra-state-attributes)
+     [&rarr; Read more](https://github.com/rmalbrecht/VaillantCloud/wiki/Entities#extra-state-attributes)
 
 *    :material-home-automation:{ .lg .middle } Services & Automations
 
@@ -68,7 +68,7 @@ This is a fork of the original [myPyllant Integration](https://github.com/signal
 
      Custom services to set holiday mode or quick veto temperature overrides, and their duration
 
-     [:material-arrow-right: Read more](2-services.md)
+     [&rarr; Read more](https://github.com/rmalbrecht/VaillantCloud/wiki/Services)
 
 </div>
 
