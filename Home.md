@@ -117,7 +117,7 @@ You only need to update one of the energy entities, all of the other ones will a
 
 You should restart Home Assistant after changing this setting.
     
-    :gear: Default is off.
+:gear: Default is off.
 
 ## Delay in seconds before refreshing data after updates
 
