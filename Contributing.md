@@ -29,18 +29,18 @@ Then call the service and copy the resulting output.
 
 == "Shell"
 
-    ```shell
-    python3 -m myVaillant.tests.generate_test_data -h
-    python3 -m myVaillant.tests.generate_test_data username password brand --country country
-    ```
+```shell
+python3 -m myVaillant.tests.generate_test_data -h
+python3 -m myVaillant.tests.generate_test_data username password brand --country country
+```
 
 == "Docker"
 
-    ```shell
-    docker run -v $(pwd)/test_data:/build/src/myVaillant/tests/json -ti ghcr.io/signalkraft/myVaillant:latest python3 -m myVaillant.tests.generate_test_data username password brand --country country
-    ```
+```shell
+docker run -v $(pwd)/test_data:/build/src/myVaillant/tests/json -ti ghcr.io/signalkraft/myVaillant:latest python3 -m myVaillant.tests.generate_test_data username password brand --country country
+```
     
-    With docker, the results will be put into `test_data/`.
+With docker, the results will be put into `test_data/`.
 
 You can then either create a PR with the created folder, or zip it
 and [attach it to an issue](https://github.com/rmalbrecht/myVaillant/issues/new/choose).
