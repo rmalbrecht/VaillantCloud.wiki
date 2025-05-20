@@ -124,7 +124,7 @@ You should restart Home Assistant after changing this setting.
 :   How long to wait between making a request (i.e. setting target temperature) and refreshing data.
     The Vaillant API takes some time to return the updated values. Setting this too low will return the old values.
     
-    :gear: Default is 5 seconds.
+:gear: Default is 5 seconds.
 
 ## Default duration in hours for quick veto
 
@@ -133,58 +133,51 @@ You should restart Home Assistant after changing this setting.
     
     With this option you can set for how long the temperature should stay set, before returning to the default value.
 
-    :gear: Default is 3 hours.
+:gear: Default is 3 hours.
 
 ## Default duration in days for away mode
 
 :   When the away mode preset is activated, this duration is used to for the end date.
 
-    :gear: Default is 365 days.
+:gear: Default is 365 days.
 
 ## Default temperature setpoint for away mode
 
 :   When away mode is activated without a temperature (for example with the away mode switch), this value is set for all zones.
 
-    :gear: Default is 10.0°C.
+:gear: Default is 10.0°C.
 
 ## Temperature controls overwrite time program instead of setting quick veto
 
-:   When raising or lowering the desired temperature in the myVAILLANT app, it sets a quick veto mode for a limited time
-    with that new temperature, if the zone is in time controlled mode. If you want to permanently change the desired
-    temperature, you need to update the time schedule.
+:When raising or lowering the desired temperature in the myVAILLANT app, it sets a quick veto mode for a limited time with that new temperature, if the zone is in time controlled mode. If you want to permanently change the desired temperature, you need to update the time schedule.
 
-    By default, this integration has the same behavior. But when enabling this option, the Home Assistant climate controls
-    instead overwrite the temperatures set in the time schedule with the new value.
+By default, this integration has the same behavior. But when enabling this option, the Home Assistant climate controls instead overwrite the temperatures set in the time schedule with the new value.
 
-    :gear: Default is off.
+:gear: Default is off.
 
-    !!! note
+    ### !!! note
     
-        If quick veto is active, the climate controls will always set the quick veto temperature.
+        **If quick veto is active, the climate controls will always set the quick veto temperature.**
 
 ## Fetch real-time statistics (not supported on every system)
 
-:   Fetches real-time statistics from the system. This includes on/off cycles and operation time.
-    if you see 404 errors in your logs after enabling this, your system doesn't support this data.
-    It's best to turn it off again.
+:   Fetches real-time statistics from the system. This includes on/off cycles and operation time. If you see 404 errors in your logs after enabling this, your system doesn't support this data. It's best to turn it off again.
 
-    :gear: Default is off.
+:gear: Default is off.
 
 ## Fetch real-time power usage (not supported on every system)
 
-:   Fetches real-time power usage of the system.
-    if you see 404 errors in your logs after enabling this, your system doesn't support this data.
-    It's best to turn it off again.
+:Fetches real-time power usage of the system. If you see 404 errors in your logs after enabling this, your system doesn't support this data. It's best to turn it off again.
 
-    :gear: Default is off.
+:gear: Default is off.
 
 ## Country
 
-:   The country you registered your myVAILLANT account in. The list of options is limited to known supported countries.
+:The country you registered your myVAILLANT account in. The list of options is limited to known supported countries.
 
 ## Brand
 
-:   Brand of your HVAC equipment and app, pick Saunier Duval if you use the MiGo Link app.
+:Brand of your HVAC equipment and app, pick Saunier Duval if you use the MiGo Link app.
 
 # Supported Brands & Countries
 
