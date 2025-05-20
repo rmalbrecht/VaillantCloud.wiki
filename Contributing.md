@@ -134,7 +134,7 @@ into [src/myVaillant/const.py](https://github.com/rmalbrecht/myVaillant/blob/mai
 
 If your myVAILLANT app has more features than this integration, chances are you have a more complex system then me.
 You can reverse engineer the API endpoints and open an issue with the requests + responses.
-See [Reverse Engineering](3-reverse-engineering.md) for a tutorial.
+See [Reverse Engineering](https://github.com/rmalbrecht/VaillantCloud/wiki/Reverse-Engineering-Android-Apps) for a tutorial.
 
 ## Running commands on your Home Assistant installation in Docker
 
