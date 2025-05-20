@@ -67,7 +67,7 @@ This is a fork of the original [myPyllant Integration](https://github.com/signal
 </div>
 
 ![Default Dashboard Screenshot](
-![image](https://github.com/user-attachments/assets/04c0d77e-c719-4f89-8c30-efbd6eceadac)
+![image](https://github.com/user-attachments/assets/0384bb70-7f9b-4c85-86ec-9c6fc3801e46)
 )
 
 # Tested Setups
