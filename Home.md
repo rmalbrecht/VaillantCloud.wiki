@@ -92,7 +92,7 @@ After setting up the integration, you can configure it further in Settings &rarr
 
 ## Seconds between energy data updates
 
-:   Wait interval between updating sensors with hourly data. Default is off, because querying for energy data can get
+:Wait interval between updating sensors with hourly data. Default is off, because querying for energy data can get
     you blocked by Vaillant quite easily ("quota exceeded" errors).
 
     Most users seem to be OK with 7200s (2 hours) or more.
