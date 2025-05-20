@@ -41,7 +41,7 @@ This is a fork of the original [myPyllant Integration](https://github.com/signal
      with [a custom service](https://github.com/rmalbrecht/VaillantCloud/wiki/Services#setting-a-time-program) or [in the Home Assistant calendar](https://github.com/rmalbrecht/VaillantCloud/wiki/Entities#calendar-entities)
      [&rarr; Read more](https://github.com/rmalbrecht/VaillantCloud/wiki/Entities#calendar-entities)
 
-*    :material-chart-line:{ .lg .middle } Track Data over Time
+*    :chart: Track Data over Time
 
      ---
 
