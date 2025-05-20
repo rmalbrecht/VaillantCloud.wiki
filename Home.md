@@ -51,7 +51,7 @@ This is a fork of the original [myPyllant Integration](https://github.com/signal
 
      Track sensor information of devices, such as temperature, humidity, operating mode, energy usage, or energy efficiency
 
-    [&rarr; Read more](https://github.com/rmalbrecht/VaillantCloud/wiki/Entities#sample-entities)
+     [&rarr; Read more](https://github.com/rmalbrecht/VaillantCloud/wiki/Entities#sample-entities)
 
 *    :material-hammer-screwdriver:{ .lg .middle } Diagnostic Data
 
