@@ -97,7 +97,7 @@ After setting up the integration, you can configure it further in Settings :mate
 
     You should restart Home Assistant after changing this setting.
     
-    :material-cog: Default is 60 seconds.
+    :gear: Default is 60 seconds.
 
 ## Seconds between energy data updates
 
@@ -128,14 +128,14 @@ After setting up the integration, you can configure it further in Settings :mate
 
     You should restart Home Assistant after changing this setting.
     
-    :material-cog: Default is off.
+    :gear: Default is off.
 
 ## Delay in seconds before refreshing data after updates
 
 :   How long to wait between making a request (i.e. setting target temperature) and refreshing data.
     The Vaillant API takes some time to return the updated values. Setting this too low will return the old values.
     
-    :material-cog: Default is 5 seconds.
+    :gear: Default is 5 seconds.
 
 ## Default duration in hours for quick veto
 
@@ -144,19 +144,19 @@ After setting up the integration, you can configure it further in Settings :mate
     
     With this option you can set for how long the temperature should stay set, before returning to the default value.
 
-    :material-cog: Default is 3 hours.
+    :gear: Default is 3 hours.
 
 ## Default duration in days for away mode
 
 :   When the away mode preset is activated, this duration is used to for the end date.
 
-    :material-cog: Default is 365 days.
+    :gear: Default is 365 days.
 
 ## Default temperature setpoint for away mode
 
 :   When away mode is activated without a temperature (for example with the away mode switch), this value is set for all zones.
 
-    :material-cog: Default is 10.0°C.
+    :gear: Default is 10.0°C.
 
 ## Temperature controls overwrite time program instead of setting quick veto
 
@@ -167,7 +167,7 @@ After setting up the integration, you can configure it further in Settings :mate
     By default, this integration has the same behavior. But when enabling this option, the Home Assistant climate controls
     instead overwrite the temperatures set in the time schedule with the new value.
 
-    :material-cog: Default is off.
+    :gear: Default is off.
 
     !!! note
     
@@ -179,7 +179,7 @@ After setting up the integration, you can configure it further in Settings :mate
     if you see 404 errors in your logs after enabling this, your system doesn't support this data.
     It's best to turn it off again.
 
-    :material-cog: Default is off.
+    :gear: Default is off.
 
 ## Fetch real-time power usage (not supported on every system)
 
@@ -187,7 +187,7 @@ After setting up the integration, you can configure it further in Settings :mate
     if you see 404 errors in your logs after enabling this, your system doesn't support this data.
     It's best to turn it off again.
 
-    :material-cog: Default is off.
+    :gear: Default is off.
 
 ## Country
 
