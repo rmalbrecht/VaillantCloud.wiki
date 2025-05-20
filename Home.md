@@ -22,11 +22,11 @@ This is a fork of the original [myPyllant Integration](https://github.com/signal
 
 | *    :material-sun-snowflake-variant:{ .lg .middle } Climate Controls | *    :material-thermostat-auto:{ .lg .middle } Set Modes & Temperatures |
 | ------------- | ------------- |
-| ---
+| 
 
      Supports climate & hot water controls, as well as ventilation and circulation pumps
 
-     [&rarr; Read more](https://github.com/rmalbrecht/VaillantCloud/wiki/Entities#sample-entities)  |      ---
+     [&rarr; Read more](https://github.com/rmalbrecht/VaillantCloud/wiki/Entities#sample-entities)  |      
 
      Control operating modes, target temperature, and presets such as holiday more or quick veto
 
