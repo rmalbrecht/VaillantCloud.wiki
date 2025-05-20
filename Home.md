@@ -152,7 +152,7 @@ By default, this integration has the same behavior. But when enabling this optio
 
 :gear: Default is off.
 
-    ### !!! note
+### **!!! note**
     
 **If quick veto is active, the climate controls will always set the quick veto temperature.**
 
