@@ -72,7 +72,9 @@ This is a fork of the original [myPyllant Integration](https://github.com/signal
 
 </div>
 
-![Default Dashboard Screenshot](assets/default-dashboard.png)
+![Default Dashboard Screenshot](
+![image](https://github.com/user-attachments/assets/04c0d77e-c719-4f89-8c30-efbd6eceadac)
+)
 
 # Tested Setups
 
@@ -88,7 +90,7 @@ This is a fork of the original [myPyllant Integration](https://github.com/signal
 
 # Options
 
-After setting up the integration, you can configure it further in Settings :material-arrow-right: Devices & Services :material-arrow-right: myVAILLANT :material-arrow-right: Configure.
+After setting up the integration, you can configure it further in Settings &rarr; Devices & Services &rarr; myVAILLANT &rarr; Configure.
 
 ## Seconds between updates
 
