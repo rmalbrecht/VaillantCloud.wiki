@@ -41,7 +41,7 @@ This is a fork of the original [myPyllant Integration](https://github.com/signal
      ---
 
      Set the schedule for climate zones, water heaters, and circulation pumps
-     with [a custom service](https://signalkraft.com/mypyllant-component/2-services/#setting-a-time-program) or [in the Home Assistant calendar](2-entities.md#calendar-entities)
+     with [a custom service](https://github.com/rmalbrecht/VaillantCloud/wiki/Services#setting-a-time-program) or [in the Home Assistant calendar](2-entities.md#calendar-entities)
 
      [:material-arrow-right: Read more](2-entities.md#calendar-entities)
 
