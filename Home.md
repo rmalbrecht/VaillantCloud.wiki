@@ -92,12 +92,11 @@ After setting up the integration, you can configure it further in Settings &rarr
 
 ## Seconds between energy data updates
 
-:Wait interval between updating sensors with hourly data. Default is off, because querying for energy data can get
-    you blocked by Vaillant quite easily ("quota exceeded" errors).
+:Wait interval between updating sensors with hourly data. Default is off, because querying for energy data can get you blocked by Vaillant quite easily ("quota exceeded" errors).
 
-    Most users seem to be OK with 7200s (2 hours) or more.
+Most users seem to be OK with 7200s (2 hours) or more.
 
-    You can also schedule your own updates with an automation, for example once a day just before midnight:
+You can also schedule your own updates with an automation, for example once a day just before midnight:
     
     ```yaml
     description: "Update VaillantCloud energy data at midnight"
@@ -114,10 +113,9 @@ After setting up the integration, you can configure it further in Settings &rarr
               - sensor.home_heating_energy_efficiency
     ```
 
-    You only need to update one of the energy entities, all of the other ones will automatically update as well.
-    To reduce API queries and avoid getting blocked, you should disable energy entities in HA that you are not interested in.
+You only need to update one of the energy entities, all of the other ones will automatically update as well. To reduce API queries and avoid getting blocked, you should disable energy entities in HA that you are not interested in.
 
-    You should restart Home Assistant after changing this setting.
+You should restart Home Assistant after changing this setting.
     
     :gear: Default is off.
 
