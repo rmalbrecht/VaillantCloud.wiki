@@ -97,9 +97,9 @@ The integration should be configured and show entities on the default dashboard.
 
 # Contributing to the underlying myVaillant library
 
-**### !!! warning**
+### **!!! warning**
 
-    **You need at least Python 3.10**
+**You need at least Python 3.10**
 
 Fork and clone the [myVaillant repository](https://github.com/rmalbrecht/myVaillant), then from within the directory run:
 
