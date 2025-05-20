@@ -190,6 +190,8 @@ After setting up the integration, you can configure it further in Settings &rarr
     It's best to turn it off again.
 
    ![image](https://github.com/user-attachments/assets/f9e5064e-afe3-4e20-a8a2-a2b5241b9aff) Default is off.
+![image](https://github.com/user-attachments/assets/36e8e70e-6a00-4467-b508-75dfc271928c)
+
 
 ## Country
 
