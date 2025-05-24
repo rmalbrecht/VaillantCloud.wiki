@@ -50,7 +50,11 @@ Then install it:
 
     ```zsh
     unzip ././myVAILLANT_3.0.0_APKPure-patched.xapk
-    adb install-multiple com.vaillantgroup.enduserapp.vaillant.apk config.mdpi.apk config.fr.apk config.en.apk config.arm64_v8a.apk
+    adb install-multiple com.vaillantgroup.enduserapp.vaillant.apk config.arm64_v8a.apk config.mdpi.apk
+      Performing Incremental Install
+      Serving...
+      Success
+      Install command complete in 1606 ms    
     ```
 
 You should see all API calls in mitmproxy's web interface on [http://127.0.0.1:8081](http://127.0.0.1:8081) now. 
