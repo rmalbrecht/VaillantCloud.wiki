@@ -10,11 +10,28 @@ Creating a hotspot from the Android device also works.
    mitmproxy -p 8080
    ```
 2. In your Android WI-FI settings set a manual proxy to the IP of the device running mitmproxy on port 8080.
-   Add a bypass for `identity.vaillant-group.com`[^1]
+   Add a bypass for `identity.vaillant-group.com`
 3. Visit [mitm.it](http://mitm.it/) on your Android device, download the CA cert & install it through the settings app
-4. Install [ADB](https://www.xda-developers.com/install-adb-windows-macos-linux/) on your laptop and connect your Android device to USB in debug mode
+4. Install ADB on your laptop and connect your Android device to USB in debug mode
 5. Look for the myVAILLANT APK online and download it
 6. Install & run [apk-mitm](https://github.com/shroudedcode/apk-mitm) on the APK and install it with adb:
+
+=== "apk-mitm myVAILLANT-3.0.0.apk"
+    ```bash
+➜  myVAILLANT apk-mitm myVAILLANT-3.0.0.apk
+  ╭ apk-mitm v1.3.0
+  ├ apktool v2.9.3
+  ╰ uber-apk-signer v1.3.0
+  Using temporary directory:
+  ✔ Checking prerequisities
+  ✔ Decoding APK file
+  ✔ Applying patches
+  ✔ Encoding patched APK file
+  ✔ Signing patched APK file
+   Done!  Patched file: ./myVAILLANT-3.0.0-patched.apk
+    ```
+
+This will take some minutes.
 
 === "apk"
 
@@ -33,12 +50,10 @@ Creating a hotspot from the Android device also works.
 
 You should see all API calls in mitmproxy's web interface on [http://127.0.0.1:8081](http://127.0.0.1:8081) now. 
    
-!!! note
-
-    If you can't log in with SSO because of a certificate error, make sure you added the exception to the proxy settings.
-
-    If you can log in, but the app reports an error, the unpinning didn't work.
-    You can try [MagiskTrustUserCertson](https://github.com/NVISOsecurity/MagiskTrustUserCertson) if you have a rooted Android device.
+Possible Error:
+* If you can't log in with SSO because of a certificate error, make sure you added the exception to the proxy settings.
+* If you can log in, but the app reports an error, the unpinning didn't work.
+* You can try [MagiskTrustUserCertson](https://github.com/NVISOsecurity/MagiskTrustUserCertson) if you have a rooted Android device.
 
 ![android-proxy](https://github.com/user-attachments/assets/be1c2eae-18ab-4650-bf00-95b7c5b709d9)
 
