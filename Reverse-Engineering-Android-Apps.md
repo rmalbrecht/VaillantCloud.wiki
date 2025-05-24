@@ -13,22 +13,22 @@ Creating a hotspot from the Android device also works.
    Add a bypass for `identity.vaillant-group.com`
 3. Visit [mitm.it](http://mitm.it/) on your Android device, download the CA cert & install it through the settings app
 4. Install ADB on your laptop and connect your Android device to USB in debug mode
-5. Look for the myVAILLANT APK online and download it
+5. Look for the [myVaillant APK](https://apkpure.com/myvaillant/com.vaillantgroup.enduserapp.vaillant) online and download it
 6. Install & run [apk-mitm](https://github.com/shroudedcode/apk-mitm) on the APK and install it with adb:
 
-=== "apk-mitm myVAILLANT-3.0.0.apk"
+=== "apk-mitm myVAILLANT_3.0.0_APKPure.xapk"
+
     ```bash
-➜  myVAILLANT apk-mitm myVAILLANT-3.0.0.apk
-  ╭ apk-mitm v1.3.0
-  ├ apktool v2.9.3
-  ╰ uber-apk-signer v1.3.0
-  Using temporary directory:
-  ✔ Checking prerequisities
-  ✔ Decoding APK file
-  ✔ Applying patches
-  ✔ Encoding patched APK file
-  ✔ Signing patched APK file
-   Done!  Patched file: ./myVAILLANT-3.0.0-patched.apk
+    ➜  apk-mitm myVAILLANT_3.0.0_APKPure.xapk
+    ╭ apk-mitm v1.3.0
+    ├ apktool v2.9.3. 
+    ╰ uber-apk-signer v1.3.0
+    ✔ Checking prerequisities
+    ✔ Decoding APK file
+    ✔ Applying patches
+    ✔ Encoding patched APK file
+    ✔ Signing patched APK file
+    Done!  Patched file: ./myVAILLANT-3.0.0-patched.apk
     ```
 
 This will take some minutes.
