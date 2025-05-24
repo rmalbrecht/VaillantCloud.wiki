@@ -10,11 +10,14 @@ Creating a hotspot from the Android device also works.
    mitmproxy -p 8080
    ```
 2. In your Android WI-FI settings set a manual proxy to the IP of the device running mitmproxy on port 8080.
-   Add a bypass for `identity.vaillant-group.com`
-3. Visit [mitm.it](http://mitm.it/) on your Android device, download the CA cert & install it through the settings app
-4. Install ADB on your laptop and connect your Android device to USB in debug mode
-5. Look for the [myVaillant APK](https://apkpure.com/myvaillant/com.vaillantgroup.enduserapp.vaillant) online and download it
-6. Install & run [apk-mitm](https://github.com/shroudedcode/apk-mitm) on the APK and install it with adb:
+3. Add a bypass for `identity.vaillant-group.com`
+4. Visit [mitm.it](http://mitm.it/) on your Android device, download the CA cert & install it through the settings app
+
+Now the client part:
+
+1. Install ADB on your laptop and connect your Android device to USB in debug mode
+2. Look for the [myVaillant APK](https://apkpure.com/myvaillant/com.vaillantgroup.enduserapp.vaillant) online and download it
+3. Install & run [apk-mitm](https://github.com/shroudedcode/apk-mitm) on the APK. This will take some minutes.
 
 === "apk-mitm myVAILLANT_3.0.0_APKPure.xapk"
 
@@ -28,23 +31,15 @@ Creating a hotspot from the Android device also works.
     ✔ Applying patches
     ✔ Encoding patched APK file
     ✔ Signing patched APK file
-    Done!  Patched file: ./myVAILLANT-3.0.0-patched.apk
+    Done!  Patched file: ././myVAILLANT_3.0.0_APKPure-patched.xapk
     ```
 
-This will take some minutes.
-
-=== "apk"
-
-    ```bash
-    apk-mitm myVAILLANT.apk
-    adb install myVAILLANT-patched.apk
-    ```
+Then install it:
 
 === "xapk"
 
     ```bash
-    apk-mitm myVAILLANT.xapk
-    unzip ./myVAILLANT-patched.xapk
+    unzip ././myVAILLANT_3.0.0_APKPure-patched.xapk
     adb install-multiple com.vaillantgroup.enduserapp.vaillant.apk config.mdpi.apk config.fr.apk config.en.apk config.arm64_v8a.apk
     ```
 
