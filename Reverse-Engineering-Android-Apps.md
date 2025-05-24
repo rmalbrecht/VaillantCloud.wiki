@@ -46,6 +46,8 @@ Now the client part:
 
 Then install it:
 
+In my version the installation failed because of a missing android:resource entry in an XML file. There is an icon missing in the meta-data section, replace the @NULL icon with the name from another icon in the file.  
+
 === "xapk"
 
     ```zsh
