@@ -13,6 +13,16 @@ Creating a hotspot from the Android device also works.
 3. Add a bypass for `identity.vaillant-group.com`
 4. Visit [mitm.it](http://mitm.it/) on your Android device, download the CA cert & install it through the settings app
 
+Host part:
+
+=== "apk-mitm myVAILLANT_3.0.0_APKPure.xapk"
+
+    ```zsh
+    brew install android-platform-tools
+    brew install --cask android-commandlinetools
+    brew install adb-enhanced
+    ```
+
 Now the client part:
 
 1. Install ADB on your laptop and connect your Android device to USB in debug mode
@@ -21,7 +31,7 @@ Now the client part:
 
 === "apk-mitm myVAILLANT_3.0.0_APKPure.xapk"
 
-    ```bash
+    ```zsh
     ➜  apk-mitm myVAILLANT_3.0.0_APKPure.xapk
     ╭ apk-mitm v1.3.0
     ├ apktool v2.9.3. 
@@ -38,7 +48,7 @@ Then install it:
 
 === "xapk"
 
-    ```bash
+    ```zsh
     unzip ././myVAILLANT_3.0.0_APKPure-patched.xapk
     adb install-multiple com.vaillantgroup.enduserapp.vaillant.apk config.mdpi.apk config.fr.apk config.en.apk config.arm64_v8a.apk
     ```
