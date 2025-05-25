@@ -46,7 +46,7 @@ Now the client part:
 
 Then install it:
 
-In my version the installation failed because of a missing android:resource entry in an XML file. There is an icon missing in the meta-data section, replace the @NULL icon with the name from another icon in the file. To do that, start apk-mitm with --wait option, the he stops before recreating the package and you can edit the files.
+In my version 3.0.0 the installation failed because of a missing android:resource entry in an XML file. There is an icon missing in the meta-data section, replace the icon-name @NULL with the name from another icon in the file. To do that, start apk-mitm with --wait option, the he stops before recreating the package and you can edit the XML-file.
 
 === "xapk"
 
