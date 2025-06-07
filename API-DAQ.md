@@ -8,7 +8,7 @@ datatype=OUTDOOR_TEMPERATURE
 
 # Response
 
-0020260914
+```json
 
 {
     "data": [
