@@ -32,7 +32,7 @@ State contains the current overall state of the heating system.
 
 # Example
 
-```yaml
+```json
 {
     "configuration": {
         "circuits": [
