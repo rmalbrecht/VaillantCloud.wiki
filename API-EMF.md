@@ -22,7 +22,7 @@ ENUM energyType
 
 # Response
 
-'''json
+```json
 
 {
     "data": [
