@@ -7,7 +7,12 @@ Here we find the article number (SKU) and the serial number for each device.
 
 # Example
 
-```json
+0020260914 = sensoCOMFORT VRC 720
+0010021117 = Vaillant aroTHERM plus VWL
+0020260962 = Internetmodul sensoNET VR 921
+0010023609 = Vaillant Hydraulikstation VWZ
+0020184843 = Vaillant VR 71 Mischer- und Solarmodule
+
 [
     {
         "articleNumber": "0020260914",
