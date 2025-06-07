@@ -1,3 +1,10 @@
+These identifiers are used in these examples
+
+installation / customer / ...
+
+faffff22-f273-4b59-b29f-4b433a059f3f
+
+
 | article number | description                             | UUID                                 |
 |----------------|-----------------------------------------|--------------------------------------|
 | 0020260914     | sensoCOMFORT VRC 720                    |                                      |
