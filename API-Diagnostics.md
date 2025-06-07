@@ -13,6 +13,7 @@ Here we find the article number (SKU) and the serial number for each device.
 0010023609 = Vaillant Hydraulikstation VWZ
 0020184843 = Vaillant VR 71 Mischer- und Solarmodule
 
+'''json
 [
     {
         "articleNumber": "0020260914",
