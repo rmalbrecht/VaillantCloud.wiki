@@ -1,5 +1,5 @@
 # Request
-'''json
+```json
 GET https://api.vaillant-group.com/service-connected-control/end-user-app-api/v1/emf/v2/faffff22-f273-4b59-b29f-4b433a059f3f/devices/fd7cdbac-fb9e-43d8-9e77-3d36665114f6/buckets?
 * resolution=HOUR&
 * operationMode=HEATING&
