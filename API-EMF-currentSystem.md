@@ -9,7 +9,7 @@ Here we find the same structure three times for
 * secondary_heat_generators
 * electric_backup_heater
 
-'''json
+```json
 
 {
     "electric_backup_heater": {
