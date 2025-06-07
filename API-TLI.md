@@ -1,10 +1,7 @@
-
-# TLI
-
-## Request
+# Request
 GET https://api.vaillant-group.com/service-connected-control/end-user-app-api/v1/systems/UUID4/tli
 
-## Response
+# Response
 TLI has a basic structure of
 
 > configuration 
@@ -13,12 +10,14 @@ TLI has a basic structure of
 > > system
 > > ventilation
 > > zones
+
 > properties 
 > > circuits
 > > dhw
 > > system
 > > ventilation
 > > zones
+
 > state 
 > > circuits
 > > dhw
@@ -27,6 +26,4 @@ TLI has a basic structure of
 > > zones
 
 Configuration contains static configuration like heating curve, ....
-
-***
 
