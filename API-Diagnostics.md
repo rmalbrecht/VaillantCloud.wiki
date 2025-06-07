@@ -13,6 +13,14 @@ Here we find the article number (SKU) and the serial number for each device.
 0010023609 = Vaillant Hydraulikstation VWZ
 0020184843 = Vaillant VR 71 Mischer- und Solarmodule
 
+| article number | description |   |   |   |
+|----------------|-------------|---|---|---|
+| 0020260914     |    sensoCOMFORT VRC 720         |   |   |   |
+| 0010021117     |             |   |   |   |
+| 0020260962     |             |   |   |   |
+| 0010023609     |             |   |   |   |
+| 0020184843     |             |   |   |   |
+
 ```json
 
 [
