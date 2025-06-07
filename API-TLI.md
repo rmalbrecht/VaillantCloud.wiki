@@ -4,26 +4,27 @@ GET https://api.vaillant-group.com/service-connected-control/end-user-app-api/v1
 # Response
 TLI has a basic structure of
 
-> configuration 
-> > circuits
-> > dhw
-> > system
-> > ventilation
-> > zones
+1. configuration 
+* circuits
+* dhw
+* system
+* ventilation
+* zones
 
-> properties 
-> > circuits
-> > dhw
-> > system
-> > ventilation
-> > zones
+2. properties 
+* circuits
+* dhw
+* system
+* ventilation
+* zones
 
-> state 
-> > circuits
-> > dhw
-> > system
-> > ventilation
-> > zones
+3. state 
+* circuits
+* dhw
+* system
+* ventilation
+* zones
+
 
 Configuration contains static configuration like heating curve, ....
 
