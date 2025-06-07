@@ -9,6 +9,17 @@ GET https://api.vaillant-group.com/service-connected-control/end-user-app-api/v1
 
 Requests from heating installation faffff22-f273-4b59-b29f-4b433a059f3f and device fd7cdbac-fb9e-43d8-9e77-3d36665114f6 the energy data for the given timeframe.
 
+ENUM operationMode
+* HEATING
+* DOMESTIC_HOT_WATER
+* COOLING
+
+ENUM energyType
+* CONSUMED_ELECTRICAL_ENERGY
+* EARNED_ENVIRONMENT_ENERGY
+* HEAT_GENERATED
+
+
 # Response
 
 '''json
