@@ -8,7 +8,7 @@ datatype=CURRENT_ROOM_TEMPERATURE
 
 # Response
 
-'''json
+```json
 
 {
     "data": [
