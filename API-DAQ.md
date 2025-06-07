@@ -8,7 +8,7 @@ datatype=OUTDOOR_TEMPERATURE
 
 # Response
 
-'''json
+0020260914
 
 {
     "data": [
