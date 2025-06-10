@@ -32,6 +32,7 @@ Each of them have some advantages and disadvantages:
 * Vaillant does not document their eBus interface
 * can be harmful to your heat pump
 * opening your heat pump and accessing some internal wiring is required
+* my personal eBus rabbit hole (https://romal.de/?s=ebus)
 
 # SG Ready
 * SG Ready is basically only two relays which your inverter uses to talk to your heat pump
